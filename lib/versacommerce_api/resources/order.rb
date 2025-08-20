@@ -27,10 +27,6 @@ module VersacommerceAPI
     def billing_address
       associated_resource "billing_address", false
     end
-
-    # def histories
-    #   associated_resource "histories"
-    # end
   end
 
 end
